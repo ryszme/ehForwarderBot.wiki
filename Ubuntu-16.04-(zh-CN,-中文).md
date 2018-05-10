@@ -12,6 +12,8 @@ sudo apt-get install python3.5 libopus0 ffmpeg libmagic1 python3-pip git nano
 ```bash
 git clone https://github.com/blueset/ehForwarderBot.git && cd ehForwarderBot
 pip3 install -r requirements.txt
+{sudo apt-get install python3-setuptools
+sudo easy_install3 pip}
 ```
 
 # 创建 Telegram Bot
